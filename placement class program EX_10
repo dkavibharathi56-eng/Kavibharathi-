@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main()
+{
+    int n,year;
+    printf("Enter a year:");
+    scanf("%d",&year);
+    if(year%400==0)
+    {
+        printf("leap year");
+    }
+    else if(year%100==0)
+    {
+        printf("Not a leap year");
+    }
+    else if(year%4==0)
+    {
+        printf("leap year");
+    }
+    else
+    {
+        printf("Not leap year");
+    }
+  return 0;
+}
+
+output:
+Enter a year:2009
+Not a leap year
