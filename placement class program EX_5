@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main()
+{
+ int days,years,months,remaining;
+ printf("Enter total days:");
+ scanf("%d",&days);
+ years=days/365;
+ remaining=days%365;
+ months=remaining/30;
+ remaining=remaining%30;
+ printf("years=%d\n",years);
+ printf("months=%d\n",months);
+ printf("days=%d",remaining);
+ return 0;
+}
+
+output:
+   Enter total days:900
+   years=2
+   months=5
+   days=20
