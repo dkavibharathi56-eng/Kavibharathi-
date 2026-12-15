@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main()
+{
+    int seconds=10000;
+    int hours,minuts,sec;
+    hours=seconds/3600;
+    minuts=(seconds%3600)/60;
+    sec=seconds%60;
+    printf("Hours=%d\n",hours);
+    printf("Minuts=%d\n",minuts);
+    printf("Seconds=%d",sec);
+    return 0;
+}
+
+output:
+   Hours=2
+   Minutes=46
+   Seconds=40
