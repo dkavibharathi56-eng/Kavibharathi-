@@ -1,0 +1,31 @@
+#include <stdio.h>
+int main()
+{
+    int a[5], i, largest;
+    int *ptr;
+    ptr = a;
+    printf("Enter 5 elements:\n");
+    for(i = 0; i < 5; i++)
+    {
+        scanf("%d", ptr + i);
+    }
+    largest = *ptr;
+    for(i = 1; i < 5; i++)
+    {
+        if(*(ptr + i) > largest)
+        {
+            largest = *(ptr + i);
+        }
+    }
+    printf("Largest number = %d", largest);
+    return 0;
+}
+
+output:
+  Enter 5 elements:
+  10
+  25
+  45
+  56
+  55
+  Largest number=56
