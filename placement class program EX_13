@@ -1,0 +1,27 @@
+#include <stdio.h>
+int main()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if (n % 3 == 0 || n % 5 == 0)
+    {
+        printf("Divisible by 3 or 5");
+    }
+    else
+    {
+        printf("Not divisible by 3 or 5");
+    }
+    return 0;
+}
+
+
+Output 1
+Enter a number: 9
+Divisible by 3 or 5
+Output 2
+Enter a number: 10
+Divisible by 3 or 5
+Output 3
+Enter a number: 7
+Not divisible by 3 or 5
