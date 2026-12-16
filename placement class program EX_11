@@ -1,12 +1,9 @@
 #include <stdio.h>
-
 int main()
 {
     int mark;
-
     printf("Enter your mark: ");
     scanf("%d", &mark);
-
     if (mark >= 90)
     {
         printf("Grade A");
@@ -31,7 +28,6 @@ int main()
     {
         printf("Fail");
     }
-
     return 0;
 }
 
@@ -39,4 +35,3 @@ int main()
 Output
 Enter your mark: 95
 Grade A
-
