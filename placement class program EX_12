@@ -1,0 +1,24 @@
+#include <stdio.h>
+int main()
+{
+    int a, b, c;
+    printf("Enter three sides: ");
+    scanf("%d %d %d", &a, &b, &c);
+    if (a == b && b == c)
+    {
+        printf("Equilateral Triangle");
+    }
+    else
+    {
+        printf("Not an Equilateral Triangle");
+    }
+    return 0;
+}
+
+
+Output 1
+Enter three sides: 5 5 5
+Equilateral Triangle
+Output 2
+Enter three sides: 5 6 5
+Not an Equilateral Triangle
