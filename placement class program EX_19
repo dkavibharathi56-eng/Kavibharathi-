@@ -1,0 +1,46 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+    int n, i;
+    int *p;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    p = (int *)malloc(n * sizeof(int));
+    printf("Enter the elements:\n");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", p + i);
+    }
+    printf("Enter new number of elements: ");
+    scanf("%d", &n);
+    p = (int *)realloc(p, n * sizeof(int));
+    printf("Enter new elements:\n");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", p + i);
+    }
+    printf("Array elements are:\n");
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", *(p + i));
+    }
+    free(p);
+    return 0;
+}
+Output
+Enter number of elements: 3
+10
+20
+30
+
+Enter new number of elements: 5
+Enter new elements:
+10
+20
+30
+40
+50
+
+Array elements are:
+10 20 30 40 50
