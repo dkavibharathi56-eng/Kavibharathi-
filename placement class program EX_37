@@ -1,0 +1,25 @@
+#include <stdio.h>
+int main()
+{
+    int a[6] = {41, 21, 8, 77, 21, -1};
+    int i, even = 0, odd = 0;
+    for(i = 0; i < 6; i++)
+    {
+        if(a[i] % 2 == 0)
+        {
+            even = even + a[i];
+        }
+        else
+        {
+            odd = odd + a[i];
+        }
+    } 
+    printf("Sum of Even Numbers = %d\n", even);
+    printf("Sum of Odd Numbers = %d\n", odd); 
+    return 0;
+}
+
+
+Output
+Sum of Even Numbers = 8
+Sum of Odd Numbers = 159
