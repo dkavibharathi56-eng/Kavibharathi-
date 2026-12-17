@@ -1,0 +1,29 @@
+#include <stdio.h>
+int main()
+{
+    int age;
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    if(age < 5)
+    {
+        printf("Ticket is Free");
+    }
+    else if(age <= 12)
+    {
+        printf("Ticket Price = Rs.20");
+    }
+    else if(age <= 59)
+    {
+        printf("Ticket Price = Rs.40");
+    }
+    else
+    {
+        printf("Ticket Price = Rs.30");
+    }
+    return 0;
+}
+
+
+Output:
+Enter your age: 10
+Ticket Price = Rs.20
