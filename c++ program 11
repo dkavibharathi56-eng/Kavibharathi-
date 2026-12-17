@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a = 5, b = 3;
+    cout << "Bitwise AND = " << (a & b) << endl;
+    cout << "Bitwise OR = " << (a | b) << endl;
+    cout << "Bitwise XOR = " << (a ^ b) << endl;
+    cout << "Bitwise NOT = " << (~a) << endl;
+    cout << "Left Shift = " << (a << 1) << endl;
+    cout << "Right Shift = " << (a >> 1) << endl;
+    return 0;
+}
+
+
+Output
+Bitwise AND = 1
+Bitwise OR = 7
+Bitwise XOR = 6
+Bitwise NOT = -6
+Left Shift = 10
+Right Shift = 2
