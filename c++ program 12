@@ -1,0 +1,49 @@
+#include<iostream>
+#include<string>
+using namespace std;
+class table
+{
+    public:
+    string colour;
+    int l, b;
+    table()
+    {
+        cout << "Default constructor is created" << endl;
+    }
+    table(string c)
+    {
+        l = 0;
+        b = 0;
+        colour = c;
+        cout << l << " " << b << " " << colour << endl;
+    }
+    table(int len, int br)
+    {
+        l = len;
+        b = br;
+        colour = "nil";
+        cout << l << " " << b << " " << colour << endl;
+    }
+    table(int i, int cc, string abc)
+    {
+        l = i;
+        b = cc;
+        colour = abc;
+        cout << l << " " << b << " " << colour << endl;
+    }
+};
+int main()
+{
+    table t;
+    table t1("blue");
+    table t2(10, 20);
+    table t3(10, 20, "black");
+    return 0;
+}
+
+
+Output
+Default constructor is created
+0 0 blue
+10 20 nil
+10 20 black
