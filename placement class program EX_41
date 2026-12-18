@@ -1,0 +1,37 @@
+#include <stdio.h>
+int main()
+{
+    int a[2][2], i, j;
+    printf("Enter 4 elements:\n");
+    for(i=0; i<2; i++)
+    {
+        for(j=0; j<2; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    printf("Odd or Even numbers:\n");
+    for(i=0; i<2; i++)
+    {
+        for(j=0; j<2; j++)
+        {
+            if(a[i][j] % 2 == 0)
+                printf("%d is Even\n", a[i][j]);
+            else
+                printf("%d is Odd\n", a[i][j]);
+        }
+    }
+    return 0;
+}
+
+
+Output
+Enter 4 elements:
+1 2
+3 4
+
+Odd or Even numbers:
+1 is Odd
+2 is Even
+3 is Odd
+4 is Even
