@@ -1,0 +1,49 @@
+#include<iostream>
+using namespace std;
+class Student
+{
+public:
+    int rollno;
+    string name;
+    int age;
+    float mark;
+ void getdata()
+    {
+        cout<<"Enter Roll Number: ";
+        cin>>rollno;
+        cout<<"Enter Name: ";
+        cin>>name;
+        cout<<"Enter Age: ";
+        cin>>age;
+        cout<<"Enter Mark: ";
+        cin>>mark;
+    }
+    void display()
+    {
+        cout<<"\n--- Student Details ---";
+        cout<<"\nRoll Number: "<<rollno;
+        cout<<"\nName: "<<name;
+        cout<<"\nAge: "<<age;
+        cout<<"\nMark: "<<mark;
+    }
+};
+int main()
+{
+    Student s1;
+    s1.getdata();
+    s1.display();
+    return 0;
+}
+
+
+Output
+Enter Roll Number: 101
+Enter Name: Ravi
+Enter Age: 18
+Enter Mark: 95
+
+--- Student Details ---
+Roll Number: 101
+Name: Ravi
+Age: 18
+Mark: 95
