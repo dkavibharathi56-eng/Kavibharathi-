@@ -1,0 +1,40 @@
+#include <stdio.h>
+struct Student
+{
+    int rollno;
+    char name[20];
+};
+int main()
+{
+    struct Student s[3];
+    int i;
+    for(i = 0; i < 3; i++)
+    {
+        scanf("%d", &s[i].rollno);
+        scanf("%s", s[i].name);
+    }
+    for(i = 0; i < 3; i++)
+    {
+        printf("\nRoll No: %d", s[i].rollno);
+        printf("\nName: %s\n", s[i].name);
+    }
+    return 0;
+}
+
+
+Output
+1
+Arun
+2
+Kumar
+3
+Priya
+
+Roll No: 1
+Name: Arun
+
+Roll No: 2
+Name: Kumar
+
+Roll No: 3
+Name: Priya
